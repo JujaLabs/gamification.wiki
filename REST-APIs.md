@@ -10,6 +10,7 @@ The [REST APIs](https://en.wikipedia.org/wiki/Representational_state_transfer) p
 | /achieve/codenjoy | POST | {"from":"max", "firstPlace":"john", "secondPlace":"bob", "thirdPlace":"alex"}| add points for codenjoy winners|
 | /user/achieveDetails | POST | {"toIds":["max", "john"]} | get achievement details for some users |
 | /user/pointSum | GET | | get total points for all users |
+Content-Type: application/json for POST method
 
 ### Old version
 
