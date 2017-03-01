@@ -21,7 +21,7 @@ Content-Type: application/json for POST method
 <table>
   <tr>  
     <th>request</th>
-    <th>response</th>
+    <th>database document</th>
   </tr>
   <tr>
     <td>
@@ -63,7 +63,7 @@ Content-Type: application/json for POST method
 <table>
   <tr>  
     <th>request</th>
-    <th>response</th>
+    <th>database documents</th>
   </tr>
   <tr>
     <td>
@@ -81,6 +81,17 @@ Content-Type: application/json for POST method
   "to":"bill",
   "point":1,
   "description":"Help with quiz",
+  "sendDate":"2017-02-28",
+  "type":"THANKS"
+}
+
+For  two thanks per day user gives thanks to himself:
+
+{
+  "from":"max",
+  "to":"max",
+  "point":1,
+  "description":"Issued two thanks",
   "sendDate":"2017-02-28",
   "type":"THANKS"
 }</pre>
@@ -106,7 +117,7 @@ Content-Type: application/json for POST method
 <table>
   <tr>  
     <th>request</th>
-    <th>response</th>
+    <th>database documents</th>
   </tr>
   <tr>
     <td>
