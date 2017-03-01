@@ -3,17 +3,27 @@ The [REST APIs](https://en.wikipedia.org/wiki/Representational_state_transfer) p
 
 Content-Type: application/json for POST method
 
+---
+
 <table>
   <tr>  
-    <th>url/method</th>
+    <th>url</th>
+    <th>method</th>
     <th>description</th>
+  </tr>
+  <tr>
+    <td><h2>/achieve/daily</h2></td>
+    <td>POST</td>
+    <td>add points for daily report</td>
+  </tr>
+</table>
+
+<table>
+  <tr>  
     <th>request</th>
     <th>response</th>
   </tr>
-
   <tr>
-    <td>/achieve/daily POST</td>
-    <td>add points for daily report</td>
     <td>
       <pre lang="js">
 {
@@ -33,10 +43,29 @@ Content-Type: application/json for POST method
 }     </pre>
     </td>
   </tr>
+</table>
 
+---
+
+<table>
+  <tr>  
+    <th>url</th>
+    <th>method</th>
+    <th>description</th>
+  </tr>
   <tr>
-    <td>/achieve/thanks POST</td>
+    <td><h2>/achieve/thanks</h2></td>
+    <td>POST</td>
     <td>add points for thanks one user by another</td>
+  </tr>
+</table>
+
+<table>
+  <tr>  
+    <th>request</th>
+    <th>response</th>
+  </tr>
+  <tr>
     <td>
       <pre lang="js">
 {
@@ -57,10 +86,29 @@ Content-Type: application/json for POST method
 }</pre>
     </td>
   </tr>
+</table>
 
+---
+
+<table>
+  <tr>  
+    <th>url</th>
+    <th>method</th>
+    <th>description</th>
+  </tr>
   <tr>
-    <td>/achieve/codenjoy POST</td>
+    <td><h2>/achieve/codenjoy</h2></td>
+    <td>POST</td>
     <td>add points for codenjoy winners</td>
+  </tr>
+</table>
+
+<table>
+  <tr>  
+    <th>request</th>
+    <th>response</th>
+  </tr>
+  <tr>
     <td>
       <pre lang="js">
 {
@@ -101,10 +149,29 @@ Content-Type: application/json for POST method
 ]</pre>
     </td>
   </tr>
+</table>
 
+---
+
+<table>
+  <tr>  
+    <th>url</th>
+    <th>method</th>
+    <th>description</th>
+  </tr>
   <tr>
-    <td>/user/achieveDetails POST</td>
+    <td><h2>/user/achieveDetails</h2></td>
+    <td>POST</td>
     <td>get achievement details for some users</td>
+  </tr>
+</table>
+
+<table>
+  <tr>  
+    <th>request</th>
+    <th>response</th>
+  </tr>
+  <tr>
     <td>
       <pre lang="js">
 {
@@ -146,10 +213,29 @@ Content-Type: application/json for POST method
 ]</pre>
     </td>
   </tr>
+</table>
 
+---
+
+<table>
+  <tr>  
+    <th>url</th>
+    <th>method</th>
+    <th>description</th>
+  </tr>
   <tr>
-    <td>/user/pointSum GET</td>
+    <td><h2>/user/pointSum</h2></td>
+    <td>GET</td>
     <td>get total points for all users</td>
+  </tr>
+</table>
+
+<table>
+  <tr>  
+    <th>request</th>
+    <th>response</th>
+  </tr>
+  <tr>
     <td></td>
     <td>
       <pre lang="js">
@@ -169,5 +255,4 @@ Content-Type: application/json for POST method
 ]</pre>
     </td>
   </tr>
-
 </table>
