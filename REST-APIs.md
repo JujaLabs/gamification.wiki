@@ -117,7 +117,7 @@ Second thanks per day:
     “...”,
     “...”,
     “...”
-] - ids of winners</pre>
+] - array of ids</pre>
     </td>
   </tr>
 </table>
