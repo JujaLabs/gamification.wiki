@@ -7,14 +7,14 @@ Content-Type: application/json for POST method
 
 <table>
   <tr>  
-    <th width = "200">url</th>
+    <th width = "250">url</th>
     <th width = "100">method</th>
-    <th width = "500">description</th>
+    <th width = "450">description</th>
   </tr>
   <tr>
-    <td width = "200"><h2>/achieve/daily</h2></td>
+    <td width = "250"><h2>/achieve/daily</h2></td>
     <td width = "100">POST</td>
-    <td width = "500">add points for daily report</td>
+    <td width = "450">add points for daily report</td>
   </tr>
 </table>
 
@@ -49,24 +49,24 @@ Content-Type: application/json for POST method
 
 <table>
   <tr>  
-    <th>url</th>
-    <th>method</th>
-    <th>description</th>
+    <th width = "250">url</th>
+    <th width = "100">method</th>
+    <th width = "450">description</th>
   </tr>
   <tr>
-    <td><h2>/achieve/thanks</h2></td>
-    <td>POST</td>
-    <td>add points for thanks one user by another</td>
+    <td width = "250"><h2>/achieve/thanks</h2></td>
+    <td width = "100">POST</td>
+    <td width = "450">add points for thanks one user by another</td>
   </tr>
 </table>
 
 <table>
   <tr>  
-    <th>request</th>
-    <th>database documents</th>
+    <th width = "400">request</th>
+    <th width = "400">database documents</th>
   </tr>
   <tr>
-    <td>
+    <td width = "400">
       <pre lang="js">
 {
   "from":"max",  
@@ -74,7 +74,7 @@ Content-Type: application/json for POST method
   "description":"Help with quiz"
 }     </pre>
     </td>
-    <td>
+    <td width = "400">
       <pre lang="js">
 {
   "from":"max",
@@ -85,7 +85,8 @@ Content-Type: application/json for POST method
   "type":"THANKS"
 }
 
-For  two thanks per day user gives thanks to himself:
+For  two thanks per day 
+user gives thanks to himself:
 
 {
   "from":"max",
@@ -103,24 +104,24 @@ For  two thanks per day user gives thanks to himself:
 
 <table>
   <tr>  
-    <th>url</th>
-    <th>method</th>
-    <th>description</th>
+    <th width = "250">url</th>
+    <th width = "100">method</th>
+    <th width = "450">description</th>
   </tr>
   <tr>
-    <td><h2>/achieve/codenjoy</h2></td>
-    <td>POST</td>
-    <td>add points for codenjoy winners</td>
+    <td width = "250"><h2>/achieve/codenjoy</h2></td>
+    <td width = "100">POST</td>
+    <td width = "450">add points for codenjoy winners</td>
   </tr>
 </table>
 
 <table>
   <tr>  
-    <th>request</th>
-    <th>database documents</th>
+    <th width = "400">request</th>
+    <th width = "400">database documents</th>
   </tr>
   <tr>
-    <td>
+    <td width = "400">
       <pre lang="js">
 {
   "from":"max", 
@@ -130,7 +131,7 @@ For  two thanks per day user gives thanks to himself:
 }  
       </pre>
     </td>
-    <td>
+    <td width = "400">
       <pre lang="js">
 [
   {
@@ -166,31 +167,31 @@ For  two thanks per day user gives thanks to himself:
 
 <table>
   <tr>  
-    <th>url</th>
-    <th>method</th>
-    <th>description</th>
+    <th width = "250">url</th>
+    <th width = "100">method</th>
+    <th width = "450">description</th>
   </tr>
   <tr>
-    <td><h2>/user/achieveDetails</h2></td>
-    <td>POST</td>
-    <td>get achievement details for some users</td>
+    <td width = "250"><h2>/user/achieveDetails</h2></td>
+    <td width = "100">POST</td>
+    <td width = "450">get achievement details for some users</td>
   </tr>
 </table>
 
 <table>
   <tr>  
-    <th>request</th>
-    <th>response</th>
+    <th width = "400">request</th>
+    <th width = "400">response</th>
   </tr>
   <tr>
-    <td>
+    <td width = "400">
       <pre lang="js">
 {
   "toIds":["max", "john"]
 }  
       </pre>
     </td>
-    <td>
+    <td width = "400">
       <pre lang="js">
 [
   {
@@ -230,25 +231,25 @@ For  two thanks per day user gives thanks to himself:
 
 <table>
   <tr>  
-    <th>url</th>
-    <th>method</th>
-    <th>description</th>
+    <th width = "250">url</th>
+    <th width = "100">method</th>
+    <th width = "450">description</th>
   </tr>
   <tr>
-    <td><h2>/user/pointSum</h2></td>
-    <td>GET</td>
-    <td>get total points for all users</td>
+    <td width = "250"><h2>/user/pointSum</h2></td>
+    <td width = "100">GET</td>
+    <td width = "450">get total points for all users</td>
   </tr>
 </table>
 
 <table>
   <tr>  
-    <th>request</th>
-    <th>response</th>
+    <th width = "400">request</th>
+    <th width = "400">response</th>
   </tr>
   <tr>
-    <td></td>
-    <td>
+    <td width = "400"></td>
+    <td width = "400">
       <pre lang="js">
 [
   {
