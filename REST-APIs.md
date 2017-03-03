@@ -3,8 +3,6 @@ The [REST APIs](https://en.wikipedia.org/wiki/Representational_state_transfer) p
 
 Content-Type: application/json for POST method
 
----
-
 <table>
   <tr>  
     <th width = "250">url</th>
@@ -21,26 +19,20 @@ Content-Type: application/json for POST method
 <table>
   <tr>  
     <th width = "400">request</th>
-    <th width = "400">database document</th>
+    <th width = "400">response</th>
   </tr>
   <tr>
     <td>
       <pre lang="js">
 {
-  "from":"max",
-  "description":"Daily report"
+  "from":"...",
+  "description":"..."
 }     </pre>
     </td>
     <td>
       <pre lang="js">
-{
-  "from":"max",
-  "to":"max",
-  "point":1,
-  "description":"Daily report",
-  "sendDate":"2017-02-28",
-  "type":"DAILY"
-}     </pre>
+“...” - achievement id
+      </pre>
     </td>
   </tr>
 </table>
@@ -63,39 +55,28 @@ Content-Type: application/json for POST method
 <table>
   <tr>  
     <th width = "400">request</th>
-    <th width = "400">database documents</th>
+    <th width = "400">response</th>
   </tr>
   <tr>
     <td width = "400">
       <pre lang="js">
 {
-  "from":"max",  
-  "to":"bill", 
-  "description":"Help with quiz"
+  "from":"...",  
+  "to":"...", 
+  "description":"..."
 }     </pre>
     </td>
     <td width = "400">
       <pre lang="js">
-{
-  "from":"max",
-  "to":"bill",
-  "point":1,
-  "description":"Help with quiz",
-  "sendDate":"2017-02-28",
-  "type":"THANKS"
-}
+First thanks per day:
+[ “...” ] - achievement id.
 
-For  two thanks per day 
-user gives thanks to himself:
-
-{
-  "from":"max",
-  "to":"max",
-  "point":1,
-  "description":"Issued two thanks",
-  "sendDate":"2017-02-28",
-  "type":"THANKS"
-}</pre>
+Second thanks per day:
+[
+    “...”,
+    “...”
+] - array of ids.	
+</pre>
     </td>
   </tr>
 </table>
@@ -118,47 +99,25 @@ user gives thanks to himself:
 <table>
   <tr>  
     <th width = "400">request</th>
-    <th width = "400">database documents</th>
+    <th width = "400">response</th>
   </tr>
   <tr>
     <td width = "400">
       <pre lang="js">
 {
-  "from":"max", 
-  "firstPlace":"john", 
-  "secondPlace":"bob", 
-  "thirdPlace":"alex"
-}  
-      </pre>
+  "from":"...", 
+  "firstPlace":"...", 
+  "secondPlace":"...", 
+  "thirdPlace":"..."
+}</pre>
     </td>
     <td width = "400">
       <pre lang="js">
 [
-  {
-    "from":"max",
-    "to":"john",
-    "point":5,
-    "description": "Codenjoy first place",
-    "sendDate":"2017-02-28",
-    "type":"CODENJOY"
-  },
-  {
-    "from":"max",
-    "to":"bob",
-    "point":3,
-    "description":"Codenjoy second place",
-    "sendDate":"2017-02-28",
-    "type":"CODENJOY"
-  },
-  {
-    "from":"max",
-    "to":"alex",
-    "point":1,
-    "description":"Codenjoy third place",
-    "sendDate":"2017-02-28",
-    "type":"CODENJOY"
-  }
-]</pre>
+    “...”,
+    “...”,
+    “...”
+] - ids of winners</pre>
     </td>
   </tr>
 </table>
@@ -187,40 +146,32 @@ user gives thanks to himself:
     <td width = "400">
       <pre lang="js">
 {
-  "toIds":["max", "john"]
+  "toIds":["...", "..."]
 }  
       </pre>
     </td>
     <td width = "400">
       <pre lang="js">
 [
-  {
-    "user": "max",
-    "details":[
-      {
-        "from": "max",
-        "to": "max",
-        "point": 1,
-        "description": "Old daily report",
-        "type": "DAILY",
-        "id": "58b43c4d35cdfd1270bcd56b",
-        "sendDate": "2017-02-28"
-      }
-    ]
+  { “user”: “...”,
+    “details”: 
+      [ 
+        { “id”: “...”,
+          “from”: “...”,
+          “to”: “...”,
+          “sendDate”: ...,
+          “point”: ...., 
+          “description”: “...”,
+          “type”: “...” 
+        }
+        ...
+      ]
   },
-  {
-    "user": "john",
-    "details": [
-      {
-        "from": "max",
-        "to": "john",
-        "point": 5,
-        "description": "Codenjoy first place",
-        "type": "CODENJOY",
-        "id": "58b43f4f35cdfd1270bcd56d",
-        "sendDate": "2017-02-28"
-      }
-    ]
+  { “user”: “...”,
+    “details”: 
+      [
+        {}...
+      ] 
   }
 ]</pre>
     </td>
@@ -253,16 +204,16 @@ user gives thanks to himself:
       <pre lang="js">
 [
   {
-    "to": "bill",
-    "point": 1
+    "to": "...",
+    "point": ...
   },
   {
-    "to": "bob",
-    "point": 3
+    "to": "...",
+    "point": ...
   },
   {
     "to": "john",
-    "point": 5
+    "point": ...
   }
 ]</pre>
     </td>
