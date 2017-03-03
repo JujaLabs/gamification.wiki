@@ -7,21 +7,21 @@ Content-Type: application/json for POST method
 
 <table>
   <tr>  
-    <th>url</th>
-    <th>method</th>
-    <th>description</th>
+    <th width = "200">url</th>
+    <th width = "100">method</th>
+    <th width = "500">description</th>
   </tr>
   <tr>
-    <td><h2>/achieve/daily</h2></td>
-    <td>POST</td>
-    <td>add points for daily report</td>
+    <td width = "200"><h2>/achieve/daily</h2></td>
+    <td width = "100">POST</td>
+    <td width = "500">add points for daily report</td>
   </tr>
 </table>
 
 <table>
   <tr>  
-    <th>request</th>
-    <th>database document</th>
+    <th width = "400">request</th>
+    <th width = "400">database document</th>
   </tr>
   <tr>
     <td>
