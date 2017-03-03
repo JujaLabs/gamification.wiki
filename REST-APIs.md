@@ -210,10 +210,6 @@ Second thanks per day:
   {
     "to": "...",
     "point": ...
-  },
-  {
-    "to": "john",
-    "point": ...
   }
 ]</pre>
     </td>
