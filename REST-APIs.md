@@ -31,7 +31,9 @@ Content-Type: application/json for POST method
     </td>
     <td>
       <pre lang="js">
-“...” - achievement id
+[
+    “...”
+] - array of ids 
       </pre>
     </td>
   </tr>
@@ -152,8 +154,9 @@ Second thanks per day:
     </td>
     <td>
       <pre lang="js">
-“...” - achievement id
-      </pre>
+[
+    “...”
+] - array of ids</pre>
     </td>
   </tr>
 </table>
