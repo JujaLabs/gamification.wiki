@@ -170,6 +170,44 @@ Second thanks per day:
     <th width = "450">description</th>
   </tr>
   <tr>
+    <td width = "250"><h2>/achieve/welcome</h2></td>
+    <td width = "100">POST</td>
+    <td width = "450">add points to new user</td>
+  </tr>
+</table>
+
+<table>
+  <tr>  
+    <th width = "400">request</th>
+    <th width = "400">response</th>
+  </tr>
+  <tr>
+    <td>
+      <pre lang="js">
+{
+  "from":"...",
+  "to":"..."
+}     </pre>
+    </td>
+    <td>
+      <pre lang="js">
+[
+    “...”
+] - array of ids 
+      </pre>
+    </td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>  
+    <th width = "250">url</th>
+    <th width = "100">method</th>
+    <th width = "450">description</th>
+  </tr>
+  <tr>
     <td width = "250"><h2>/user/achieveDetails</h2></td>
     <td width = "100">POST</td>
     <td width = "450">get achievement details for some users</td>
