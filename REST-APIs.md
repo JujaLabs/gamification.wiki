@@ -208,7 +208,7 @@ Second thanks per day:
     <th width = "450">description</th>
   </tr>
   <tr>
-    <td width = "250"><h2>/achieve/keeper/thanks</h2></td>
+    <td width = "250"><h2>/achieve/keepers/thanks</h2></td>
     <td width = "100">POST</td>
     <td width = "450">add points to active keepers</td>
   </tr>
