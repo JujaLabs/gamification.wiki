@@ -9,4 +9,4 @@ where
 **server** - gamification microservice server,
 **port** - gamification microservice port.
 
-You can also see the documentation here [REST APIs](https://github.com/JuniorsJava/gamification/wiki/REST-APIs) 
+You can also see the documentation here [architecture](https://github.com/JujaLabs/docs/tree/master/architecture/gamification) 
